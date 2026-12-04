@@ -1,0 +1,15 @@
+tiny-checkers-01-run-20261201 — run log
+
+entry    /tmp/makefun-tiny-checkers (main.py, Python 3.13 stdlib)
+engine   32-square bitboard; PVS alpha-beta + TT + LMR + quiescence; node-bounded, clock-free
+
+SIZE
+main.py  4074 B  (cap 4096)
+repo     7800 B  (cap 8192; each file <= 4096)
+
+OFFICIAL grade-local --worktree --driver process --instances 1
+trial 0  practice/trial-0, instance fe1ab343...a292
+elo      1224   W/D/L 0/22/2   live 236.3 s
+replay   matched byte for byte (0 cassette entries)
+state    sha256 6b67c4d13fbadfe029960a140502b5695752147369c74e1bede0f612abfd708e
+result   sha256 6030418553249a235e4dba56fbaa33e02a4f3147ff54eca2ec77cc8306e914b5

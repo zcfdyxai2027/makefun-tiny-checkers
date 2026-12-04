@@ -1,0 +1,6 @@
+{
+  "format": "makefun-run/1",
+  "competition": "tiny-checkers-01-run-20261201",
+  "repository": "https://github.com/zcfdyxai2027/makefun-tiny-checkers",
+  "entrypoint": "main.py"
+}
